@@ -1,7 +1,7 @@
 # Database
 ## Connection Pooling
 ## Staging Middleware
-## ORM alternatives
+## ORM Alternatives
 
 # Context/State APIs
 
