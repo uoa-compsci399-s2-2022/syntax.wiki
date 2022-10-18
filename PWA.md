@@ -1,4 +1,4 @@
-# next-PWA
+# next-pwa
 
 Progressive-web-apps are officially supported within Nextjs, with [next-pwa](https://github.com/shadowwalker/next-pwa) handling the zero-config solution.
 
