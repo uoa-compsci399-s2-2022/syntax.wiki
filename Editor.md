@@ -10,6 +10,8 @@ Our editor uses the following default extensions:
 - Link
 - Placeholder
 - Bubble Menu
+- Collaboration
+- CollaborationCursor
 
 Extensions we've made or customised:
 - CodeBlock 
