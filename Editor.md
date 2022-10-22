@@ -1,4 +1,25 @@
 # TipTap
+TipTap is a headless editor framework for JavaScript/TypeScript. It is open-source and customisable, which allows us to create a specialised editor.
+
+Our editor uses the following default extensions:
+- StarterKit
+- BulletList
+- UnderLine
+- Superscript
+- YouTube
+- Link
+- Placeholder
+- Bubble Menu
+
+Extensions we've made or customised:
+- CodeBlock 
+    - Created with CodeMirror with a customised UI
+    - Able to execute code with tio.run
+- Image (Extends from default TipTap Image extension)
+    - Enabled handling paste and dropping images changing image size
+- Drawing (Extends from default TipTap Image extension)
+    - Enables user to edit drawings
+    - Drawings are made using the tldraw app
 
 # Images
 Image hosting is handled through an S3 bucket and controlled via the aws-sdk
