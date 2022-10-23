@@ -1,4 +1,4 @@
-# yjs
+# Yjs
 Yjs is a shared editing framework. It exposes Shared Types that can be manipulated like any other data type but are also synced automatically.
 
 ## y-webrtc
