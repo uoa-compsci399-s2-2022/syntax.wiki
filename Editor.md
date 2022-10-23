@@ -1,5 +1,5 @@
 # TipTap
-TipTap is a headless editor framework for JavaScript/TypeScript. It is open-source and customisable, which allows us to create a specialised editor.
+TipTap is a headless editor framework for JavaScript/TypeScript. It is open-source and customisable, which allows us to create a specialised editor. Y.js is a CRDT implementation that supports TipTap.js making it quicker to implement collaboration and awareness.
 
 Our editor uses the following default extensions:
 - StarterKit
