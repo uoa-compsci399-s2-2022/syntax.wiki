@@ -57,7 +57,7 @@ Image Tiptap Node
 # Codemirror
 CodeMirror is a text editor component specialised for code and is the base of our customised Code Block Node. It provides integration with multiple programming languages. Languages we decided to support are C, C++(clang compilers), Java(Oracle JDK), JavaScript(javascript-node), and Python3. 
 
-The UI uses the One Dark theme and is made with NextUI.
+The UI is made with NextUI and uses the One Dark and Tomorrow theme.
 
 ## tio.run API
 
