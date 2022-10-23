@@ -1,11 +1,14 @@
 # Database
 ### Connection Pooling
-### Staging Middleware
+There is only a finite amount of connections a database can have at one time due to RAM limits. every function requires a connection to the database and by default a serverless function will create a new connection. Prisma handles this at a surface level and keep the connection limit down across functions. However, as the userbase grows, so will this connection count. It is not only recommended, but an almost necessity to have a connection pooler as a middleman between users and the database in both a cloud or self-hosted instance. [Prisma offers their own data proxy](https://www.prisma.io/docs/data-platform/data-proxy) but it is easily self-hosted or managed on AWS
+
 ### ORM Alternatives
+
+Prisma is a very nice to work with ORM when using relations. It does however, lack support for large projection and aggregation within MongoDB as its still a young development. often times when searching for an issue or a topic, a GitHub issue was often found unanswered or terminally on the "Todo" list. Using a different provider such as SupaBase or a home-made mongoose ORM could work.
 
 # Context/State APIs
 
-Current implementation uses the React ``useContext`` hook in order to create a global state store. This is not the most efficent nor performant way to accomplish what we need. The better solution is to use something like zustard or redux-toolkit.
+Current implementation uses the React ``useContext`` hook in order to create a global state store. This is not the most efficient nor performant way to accomplish what we need. The better solution is to use something like Zustard or redux-toolkit.
 
 # Editor
 
