@@ -17,6 +17,6 @@ Various components such as Buttons, Modal, Input, etc. are all used from NextUI.
 
 # Icon Set
 
-[Heroicons](https://heroicons.com/) are used for icons throughout the app except for the note's toolbar.
+* [Heroicons](https://heroicons.com/) are used for icons throughout the app except for the note's toolbar.
 
-[Material Design icons](https://react-icons.github.io/react-icons/icons?name=md) (markdown toolbar) was only used in the note's toolbar.
+* [Material Design icons](https://react-icons.github.io/react-icons/icons?name=md) (markdown toolbar) was only used in the note's toolbar.
