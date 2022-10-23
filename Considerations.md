@@ -1,3 +1,7 @@
+# Authentication
+
+next-auth relies on openid-client, which does not support HTTP proxys. If you're on a network which uses a corporate proxy, then a local connection will fail. [next-auth outlines a solution with a custom update](https://next-auth.js.org/tutorials/corporate-proxy)
+
 # Database
 ### Connection Pooling
 There is only a finite amount of connections a database can have at one time due to RAM limits. every function requires a connection to the database and by default a serverless function will create a new connection. Prisma handles this at a surface level and keep the connection limit down across functions. However, as the userbase grows, so will this connection count. It is not only recommended, but an almost necessity to have a connection pooler as a middleman between users and the database in both a cloud or self-hosted instance. [Prisma offers their own data proxy](https://www.prisma.io/docs/data-platform/data-proxy) but it is easily self-hosted or managed on AWS
