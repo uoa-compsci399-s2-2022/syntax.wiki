@@ -15,5 +15,7 @@ On Desktop, it's possible to show both the group sidebar and the note simultaneo
 | Mobile | Desktop |
 | --- | --- |
 | ![](https://i.imgur.com/HI9JeEB.png) | ![](https://i.imgur.com/Gjxtlcv.png) |
-| Note toolbar is along the bottom of the mobile's screen | On desktop, the note toolbar is along the top underneath the note's details. |
+| Note toolbar is along the bottom of the mobile's screen | Note toolbar is along the top underneath the note's details. |
 
+It's difficult and a huge hassle to go back and forth on mobile thus the note toolbar is fixated at the bottom for the user's ease of access.
+For desktop users, with regular use of syntax, they can get familiar with keyboard shortcuts and streamline their note-taking experience.
