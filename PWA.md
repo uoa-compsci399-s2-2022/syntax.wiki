@@ -2,16 +2,19 @@
 
 Progressive-web-apps are officially supported within Nextjs, with [next-pwa](https://github.com/shadowwalker/next-pwa) handling the zero-config solution.
 
-A PWA allows for a cross-platform installable application with a central deployment source. This enables the possibility with offline caching to re-emit later on connection, or to serve a fully functional client dependent user experience.
+A PWA allows for a cross-platform installable application with a central deployment source. This enables the possibility with offline caching to re-emit later on connection, or to serve a fully functional client-dependent user experience.
 
-# Installing the PWA
+## Installing the PWA
 
-To install the web-app as a PWA, go to the live site (prod or dev) and a "install app" action button should appear within the url/search bar (this could be dependent on system as some mobile systems prompt the user to install rather than showing anything upfront to the user). Upon installing, opening the PWA will now create its own independent web window. 
+To install the web app as a PWA, go to the live site (prod or dev), and an "Install App" action button should appear within the URL/search bar. This button may differ between systems as some mobile systems prompt the user to install rather than displaying anything upfront. Upon installing, opening the PWA will create its own independent web window.
 
-Since the PWA is built from the current version, any additional updates will require a "rebuild" of any static elements that are cached.
+Since the PWA is built from the current version, any additional updates will require a "rebuild" of any cached static elements.
 
-note: Mangement of this webapp could be through your browser for actions such as reloading the service worker, or even uninstalling.
+Note: Management of this web app could be through your browser for actions such as reloading the service worker or even uninstalling.
 
-# Safari
+## Operating Systems
 
-IOS and Mac only allow the installation of a PWA through safari https://web.dev/learn/pwa/progressive-web-apps/#mobile-devices
+- iOS and iPadOS only allow the installation of a PWA through Safari
+- macOS only allows installation of a PWA through Google Chrome or Microsoft Edge
+
+https://web.dev/learn/pwa/progressive-web-apps/#mobile-devices
