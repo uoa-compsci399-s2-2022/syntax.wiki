@@ -1,6 +1,6 @@
 # Differences
 
-## Groups Sidebar
+## Group Sidebar
 | Mobile | Desktop |
 | --- | --- |
 | ![](https://i.imgur.com/Y52yg3y.png)  | ![](https://i.imgur.com/84wr1Zn.png) |
