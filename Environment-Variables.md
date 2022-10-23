@@ -1,4 +1,4 @@
-# Expected config
+# Expected Config
 
 * `S3_SECRET_KEY`
 * `S3_ACCESS_KEY`
@@ -8,8 +8,8 @@
 * `NEXTAUTH_URL`
 * `GOOGLE_SECRET`
 * `GOOGLE_ID`
-* `DATABASE_URLy`
+* `DATABASE_URL`
 
-# Vercel integration 
+# Vercel Integration 
 
 https://vercel.com/docs/concepts/projects/environment-variables
