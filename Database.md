@@ -15,4 +15,4 @@ MongoDB Atlas is a multi-cloud database platform that allows setting up, deployi
 
 # Prisma
 
-Prisma is an Object-Relational Mapping for our MongoDB calls for our serverless functions. It has a custom Schema Definition Language(SDL) that automatically writes migrations and generates type-safe code. Prisma schema keeps the database schema in sync and maintains the existing data whenever there are changes within the schema models.
+Prisma is an Object-Relational Mapping for our MongoDB calls for our serverless functions. It has a custom Schema Definition Language(SDL) that automatically writes migrations and generates type-safe code. Prisma schema keeps the database schema in sync and maintains the existing data whenever there are changes within the schema models. NextAuth.js supports both MongoDB and Prisma by providing an adapter. This simplifies the authentication.
