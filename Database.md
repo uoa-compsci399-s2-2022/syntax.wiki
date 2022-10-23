@@ -1,8 +1,8 @@
 # MongoDB Atlas
 
-MongoDB is a NoSQL database that stores data in BSON format. MongoDB Atlas is a multi-cloud database platform that allows setting up, deploying and scaling a database. 
+MongoDB is a NoSQL database that stores data in BSON format. The document database is gathered into collections. Frequently accessed data is stored in the same place, allowing faster read operations.
 
-The document database is gathered into collections. Our database consists of 7 collections:
+Our database consists of 7 collections:
 - Account
 - Group
 - Note
@@ -11,7 +11,7 @@ The document database is gathered into collections. Our database consists of 7 c
 - User
 - VerificationToken
 
-Frequently accessed data is stored in the same place, allowing faster read operations.
+MongoDB Atlas is a multi-cloud database platform that allows setting up, deploying and scaling a database. It provides a UI to interact with your database. 
 
 # Prisma
 
