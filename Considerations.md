@@ -16,7 +16,7 @@ TipTap is a very advanced and customized editor, however the use within a server
 
 # Collaboration
 
-
+WebRTC is a peer-to-peer connection. It heavily depends on the peers connections and the ability to bypass any firewall which prevents peer connections. To circumvent these issues, An internally hosted signaling server or TURN server may be able to alleviate these issues.
 
 # PWA
 
