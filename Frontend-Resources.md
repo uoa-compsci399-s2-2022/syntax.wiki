@@ -1,11 +1,11 @@
 # Interface
-#### Editor
+## Editor
 <img src="https://i.imgur.com/GbcE0gK.png" alt="Editor (dark mode)" width="50%" /><img src="https://i.imgur.com/8wLahnf.png" alt="Editor (light mode)" width="50%" />
 
-#### Home Page
+## Home Page
 <img src="https://i.imgur.com/WjYekpE.png" alt="Home page (dark mode)" width="50%" /><img src="https://i.imgur.com/6Gxf73k.png" alt="Home page (light mode)" width="50%" />
 
-#### Sign In Page (via Google)
+## Sign In Page
 <img src="https://i.imgur.com/DjeHkxX.png" alt="Sign in page (dark mode)" width="50%" /><img src="https://i.imgur.com/t1nY8nY.png" alt="Sign in page (light mode)" width="50%" />
 
 # Frontend Resources
