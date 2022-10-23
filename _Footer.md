@@ -1,0 +1,1 @@
+![syntax logo](https://github.com/uoa-compsci399-s2-2022/syntax/blob/main/public/icons/icon-64x64.png)
