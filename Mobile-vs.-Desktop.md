@@ -1,6 +1,4 @@
-# Differences
-
-## Group Sidebar
+# Group Sidebar
 | Mobile | Desktop |
 | --- | --- |
 | ![](https://i.imgur.com/Y52yg3y.png)  | ![](https://i.imgur.com/84wr1Zn.png) |
@@ -11,7 +9,7 @@ On Mobile, we made use of the limited screen space and have the group sidebar ta
 On Desktop, it's possible to show both the group sidebar and the note simultaneously. By default, an empty note is shown and the group sidebar is open. Which allows users to either type immediately on the new note or go through their existing notes. 
 
 
-## Note Toolbar
+# Note Toolbar
 | Mobile | Desktop |
 | --- | --- |
 | ![](https://i.imgur.com/HI9JeEB.png) | ![](https://i.imgur.com/Gjxtlcv.png) |
