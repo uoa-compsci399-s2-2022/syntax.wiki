@@ -8,7 +8,6 @@ We used two themes for the code block to match the light and dark theme of synta
 * [Tomorrow theme](https://thememirror.net/tomorrow) is used when syntax is in light mode.
 
 
-These were imported into CodeMirrorExtension.js
 
 # React Component Library
 
@@ -20,4 +19,4 @@ Various components such as Buttons, Modal, Input, etc. were all used from NextUI
 
 [Heroicons](https://heroicons.com/)
 
-[Material Design icons](https://react-icons.github.io/react-icons/icons?name=md) (markdown toolbar) was used in the note's toolbar in Toolbar.js 
+[Material Design icons](https://react-icons.github.io/react-icons/icons?name=md) (markdown toolbar) was used in the note's toolbar.
