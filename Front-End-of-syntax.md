@@ -1,7 +1,5 @@
 # Colour Theme & Resources
 
-[Material Design](https://material.io/design/color/dark-theme.html)
-
 ## Code Block Themes
 We used two themes for the code block to match the light and dark theme of syntax:
 
