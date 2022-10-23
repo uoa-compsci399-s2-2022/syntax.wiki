@@ -46,6 +46,7 @@ Image Tiptap Node
 
 - Prosemirror plugin with paste and onDrop to allow pasting and dropping images within the editor
 - Added attributes of size and float so that users can adjust size and image property of images
+
 # Tldraw
 
 [tldraw/tldraw package
@@ -54,8 +55,9 @@ Image Tiptap Node
 - When saving, we unselect everything and then get the image to make sure we get the entire drawing
 - Image is then uploaded to the S3 bucket with the closeHandler and set in the editor
 - When editing images, if the content differs from the previous image, the last drawing will be deleted and replaced with the new image.
+
 # Codemirror
-CodeMirror is a text editor component specialised for code and is the base of our customised Code Block Node. It provides integration with multiple programming languages. Languages we decided to support are C, C++(clang compilers), Java(Oracle JDK), JavaScript(javascript-node), and Python3. 
+CodeMirror is a text editor component specialised for code and is the base of our customised Code Block Node. It provides integration with multiple programming languages. Languages we decided to support are C, C++ (clang compilers), Java (Oracle JDK), JavaScript (javascript-node), and Python3. 
 
 The UI is made with NextUI and uses the One Dark and Tomorrow theme.
 
@@ -63,13 +65,13 @@ The UI is made with NextUI and uses the One Dark and Tomorrow theme.
 
 tio.run is a collection of online interpreters for multiple programming languages. It is executed in a sandboxed environment then the results are sent back to the user.
 
-- URL to the tio.run API is found at https://tio.run/cgi-bin/static/[runURL]/[randomly generated hexadecimal string]
+- URL to the tio.run API is found at `https://tio.run/cgi-bin/static/[runURL]/[randomly generated hexadecimal string]`
 - The programming language, input and code is sent within the POST request body then the response returns the output and system output information
 
 # Exporting notes
-We implemented three ways to export files for variability, HTML, markdown, PDF)
-- Formatting is done within the backend at api/note/[noteId]/export/[format]
-- We grab note content via the note controller and use Tiptap’s generateHTML() function to create the HTML for note content and edit the content further
+We implemented three ways to export files for variability (HTML, markdown, PDF)
+- Formatting is done within the backend at `api/note/[noteId]/export/[format]`
+- We grab note content via the note controller and use Tiptap’s `generateHTML()` function to create the HTML for note content and edit the content further
 - With HTML formatting, we send the HTML from this template
 - For markdown, we convert the HTML into markdown using the Turndown library
 - For PDF, we convert the HTML into markdown formatting using the Turndown library, then convert it to PDF using md-to-pdf library. This allows consistency within the presentation of the three formats
