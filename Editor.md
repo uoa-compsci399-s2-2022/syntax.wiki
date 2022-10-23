@@ -55,12 +55,9 @@ Image Tiptap Node
 - Image is then uploaded to the S3 bucket with the closeHandler and set in the editor
 - When editing images, if the content differs from the previous image, the last drawing will be deleted and replaced with the new image.
 # Codemirror
+CodeMirror is a text editor component specialised for code and is the base of our customised Code Block Node. It provides integration with multiple programming languages. Languages we decided to support are C, C++(clang compilers), Java(Oracle JDK), JavaScript(javascript-node), and Python3. 
 
-Code Block Node
-
-Languages we decided to support are C, C++(clang compilers), Java(Oracle JDK), JavaScript(javascript-node), and Python3.
-
-- UI is made with NextUI and is compatible with dark and light mode 
+The UI uses the One Dark theme and is made with NextUI.
 
 ## tio.run API
 
