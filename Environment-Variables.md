@@ -5,20 +5,21 @@
 * `AWS_BUCKET_REGION`
 * `AWS_BUCKET_NAME`
 
-[This vercel guide explains the interaction with Nextjs](https://vercel.com/guides/how-can-i-use-aws-s3-with-vercel#creating-a-new-s3-bucket)
+[This Vercel guide explains the interaction with Nextjs](https://vercel.com/guides/how-can-i-use-aws-s3-with-vercel#creating-a-new-s3-bucket)
+
 * `NEXTAUTH_SECRET`
 * `NEXTAUTH_URL`
 
-[next-auth env specific outlined here](https://next-auth.js.org/configuration/options)
+[NextAuth env specific variables outlined here](https://next-auth.js.org/configuration/options)
+
 * `GOOGLE_SECRET`
 * `GOOGLE_ID`
 
-[Creating a google provider as of 2022](https://next-auth.js.org/providers/google)
+[Creating a Google provider as of 2022](https://next-auth.js.org/providers/google)
+
 * `DATABASE_URL`
 
-[Your cloud, or self-hosted connection URi string](https://www.mongodb.com/docs/manual/reference/connection-string/)
-
-
+[Your cloud or self-hosted connection URI string](https://www.mongodb.com/docs/manual/reference/connection-string/)
 
 # Vercel Integration 
 
