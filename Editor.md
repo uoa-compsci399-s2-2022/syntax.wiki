@@ -22,6 +22,9 @@ Extensions we've made or customised:
 - Drawing (Extends from default TipTap Image extension)
     - Enables user to edit drawings
     - Drawings are made using the tldraw app
+- ExportCodeBlock
+    - Used for formatting code blocks for exporting
+    - Only used within the /api/note/[noteId]/export
 
 # Images
 Image hosting is handled through an S3 bucket and controlled via the aws-sdk
@@ -74,5 +77,5 @@ We implemented three ways to export files for variability (HTML, markdown, PDF)
 - We grab note content via the note controller and use Tiptap’s `generateHTML()` function to create the HTML for note content and edit the content further
 - With HTML formatting, we send the HTML from this template
 - For markdown, we convert the HTML into markdown using the Turndown library
-- For PDF, we convert the HTML into markdown formatting using the Turndown library, then convert it to PDF using md-to-pdf library. This allows consistency within the presentation of the three formats
+- For PDF, we export via `window.print()`
 
