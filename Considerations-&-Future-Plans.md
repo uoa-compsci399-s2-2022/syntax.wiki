@@ -31,13 +31,13 @@ The PWA view and sandbox is limited on some platforms due to restrictions set by
 Updates do not naturally propagate to all installed clients, so logic must be applied in order to sync the PWA with the current live build of the web-app. Using [Workbox](https://github.com/shadowwalker/next-pwa#runtime-caching) to broadcast an update is the intended integration for this.
 
 # Future Plans
-* Offline support
 * Note suggestions
-* Guided tour on first arrival
-* Better shared note grouping
+* Offline support
+* Guided tour for new users
+* Note group improvements
+  * Better shared note grouping
+  * Ability to filter groups
 * Cloud backups
-* Filter groups
 * Shareable links/invite via links
-  * Extended ownership permissions
-* Extendable home dashboard
+* Information popups (file upload fail, rate limits, etc.)
 
