@@ -59,7 +59,7 @@ Image Tiptap Node
 - Image is then uploaded to the S3 bucket with the closeHandler and set in the editor
 - When editing images, if the content differs from the previous image, the last drawing will be deleted and replaced with the new image.
 
-# Codemirror
+# CodeMirror
 CodeMirror is a text editor component specialised for code and is the base of our customised Code Block Node. It provides integration with multiple programming languages. Languages we decided to support are C, C++ (clang compilers), Java (Oracle JDK), JavaScript (javascript-node), and Python3. 
 
 The UI is made with NextUI and uses the One Dark and Tomorrow theme.
@@ -71,11 +71,11 @@ tio.run is a collection of online interpreters for multiple programming language
 - URL to the tio.run API is found at `https://tio.run/cgi-bin/static/[runURL]/[randomly generated hexadecimal string]`
 - The programming language, input and code is sent within the POST request body then the response returns the output and system output information
 
-# Exporting notes
+# Exporting Notes
 We implemented three ways to export files for variability (HTML, markdown, PDF)
 - Formatting is done within the backend at `api/note/[noteId]/export/[format]`
 - We grab note content via the note controller and use Tiptap’s `generateHTML()` function to create the HTML for note content and edit the content further
 - With HTML formatting, we send the HTML from this template
-- For markdown, we convert the HTML into markdown using the Turndown library
-- For PDF, we export via `window.print()`
+- For markdown, we convert the HTML into markdown using the [Turndown](https://github.com/mixmark-io/turndown) library
+- For PDF, we export via `window.print()` through the [react-to-print](https://github.com/gregnb/react-to-print) library
 
